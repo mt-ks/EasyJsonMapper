@@ -1,8 +1,8 @@
 {
-    "name": "mehmetbeyhz/easy-json-mapper",
+    "name": "mt-ks/easy-json-mapper",
     "description": "PHP Easy Json Mapper",
-    "version": "1.0",
     "type": "library",
+    "homepage": "https://github.com/mt-ks/EasyJsonMapper",
     "license": "MIT",
     "authors": [
         {
@@ -18,5 +18,8 @@
         "psr-4": {
             "EJM\\" : "src"
         }
+    },
+    "replace": {
+        "mehmetbeyhz/easy-json-mapper": "*"
     }
 }

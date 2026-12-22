@@ -2,7 +2,7 @@ Easy JSON Mapper.
 
 Install 
 ```
-composer require mehmetbeyhz/easy-json-mapper:dev-master
+composer require mt-ks/easy-json-mapper
 ```
 
 ```php
