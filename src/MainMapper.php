@@ -3,7 +3,12 @@ namespace EJM;
 
 /**
  * Class MainMapper
+ *
+ * Mapped values are stored as dynamic properties (set via __call/__set);
+ * the attribute keeps that allowed on PHP 8.2+ without deprecation notices.
+ * On PHP < 8.0 the line is a comment.
  */
+#[\AllowDynamicProperties]
 class MainMapper
 {
     /**
